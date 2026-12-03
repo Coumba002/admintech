@@ -1,4 +1,5 @@
 import 'package:flutter/material.dart';
+import '../widgets/logout_button.dart';
 
 class AdminDashboard extends StatefulWidget {
   @override
@@ -221,6 +222,8 @@ class _AdminDashboardState extends State<AdminDashboard>
             ],
           ),
         ),
+        const LogoutButton(color: Color(0xFFDC2626)),
+        const SizedBox(width: 8),
       ],
     );
   }

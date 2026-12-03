@@ -1,4 +1,5 @@
 import 'package:flutter/material.dart';
+import '../widgets/logout_button.dart';
 
 class TechnicianDashboard extends StatefulWidget {
   final String technicianName;
@@ -324,7 +325,9 @@ class _TechnicianDashboardState extends State<TechnicianDashboard>
                   ],
                   
                   const Spacer(),
-                  
+
+                  const LogoutButton(color: Color(0xFF10B981)),
+
                   // Notifications
                   Stack(
                     children: [
