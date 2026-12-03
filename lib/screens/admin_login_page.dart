@@ -451,7 +451,7 @@ class _AdminLoginPageState extends State<AdminLoginPage>
             },
             decoration: InputDecoration(
               labelText: 'Adresse email',
-              hintText: 'admin@senelec.sn',
+              hintText: 'admin@senelec.com',
               prefixIcon: const Icon(Icons.email_outlined, color: Color(0xFF3B82F6)),
               border: OutlineInputBorder(
                 borderRadius: BorderRadius.circular(12),
