@@ -19,7 +19,7 @@ class AuthService {
   }) async {
     await Future.delayed(const Duration(milliseconds: 400));
 
-    final emailTrim = email.trim();
+    final emailTrim = email.trim().toLowerCase();
     final passwordTrim = password.trim();
 
     if (role == 'admin' &&
