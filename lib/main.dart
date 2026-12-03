@@ -2,6 +2,7 @@ import 'package:flutter/material.dart';
 import 'screens/home_screen.dart';
 import 'screens/login_page.dart';
 import 'screens/admin_dashboard.dart';
+import 'screens/technician_dashboard.dart';
 
 void main() async {
   WidgetsFlutterBinding.ensureInitialized();
@@ -31,21 +32,11 @@ class MyApp extends StatelessWidget {
       ),
       routes: {
         '/admin': (context) =>  AdminDashboard(),
-        '/technicien': (context) => const _PlaceholderScreen(title: 'Espace Technicien'),
+        '/technicien': (context) => const TechnicianDashboard(
+              technicianName: 'Technicien démo',
+              technicianZone: 'Dakar Centre',
+            ),
       },
-    );
-  }
-}
-
-class _PlaceholderScreen extends StatelessWidget {
-  final String title;
-  const _PlaceholderScreen({Key? key, required this.title}) : super(key: key);
-
-  @override
-  Widget build(BuildContext context) {
-    return Scaffold(
-      appBar: AppBar(title: Text(title)),
-      body: Center(child: Text(title, style: const TextStyle(fontSize: 24))),
     );
   }
 }
